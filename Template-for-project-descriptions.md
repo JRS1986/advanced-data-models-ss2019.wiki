@@ -1,6 +1,6 @@
 # Project Title
 ## Abstract
-A short (up to 250 word) on the topic and why it is the most interesting topic in the whole wide world.
+A short (up to 250 word) description on the topic and why it is the most interesting topic in the whole wide world.
 ## The facts
 Some facts and related work on the problem. Maybe an explainatory example. Also include videos and links.
 ## Expected results
