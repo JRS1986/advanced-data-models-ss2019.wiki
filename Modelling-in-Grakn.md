@@ -8,3 +8,6 @@ Some facts and related work on the problem. Maybe an explanatory example. Also, 
 ## Expected results
 What is expected as the outcome of this project?
 ## Literature
+* http://grakn.ai/
+* https://blog.grakn.ai/knowledge-graph-representation-grakn-ai-or-owl-506065bd3f24
+* https://dev.grakn.ai/docs/schema/rules
