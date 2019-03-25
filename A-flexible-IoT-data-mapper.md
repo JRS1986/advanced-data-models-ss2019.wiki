@@ -26,12 +26,7 @@ ethernet TCP/IP based production network. The production net is connected to
 companies enterprise resource planning systems like SAP and possibly the internet.
 Figure 1 shows an exemplary network topology.
 
-+----------------+
-|                |
-|  Bildchen      |
-|  cpx-iot       |
-|                | 
-+----------------+
+
 
 Connecting industrial devices and machines to the internet allows for continuous
 data recording. This enables a range of options for generating knowledge about
@@ -100,6 +95,11 @@ determined and configured by the programmer during setup and must not change.
   generic datatype "number". Depending on the cloud backend this extra
   information must be configured in the system.
 
+* For local on premise MQTT Broker data points from device must be mapped to MQTT topics.
+  It is common that many machines of the exact same type exist in a customer plant. Hence 
+  the namespaces or MQTT topic prefix must be configured by the customer.
+  Ideally also the datapoint to MQTT topic mapping and the publish interval can be configured.
+
 Bonus: ?
 * In cases where devices do not allow for changing the engineering units a
   formula may be provided to convert sensor readings to values with one common
@@ -112,3 +112,7 @@ Bonus: ?
 
 
 ## Literature
+
+[Siemens Mindconnect Library](https://developer.mindsphere.io/apis/connectivity-mindconnect/api-mindconnect-overview.html)
+
+[MQTT Specification](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html)
