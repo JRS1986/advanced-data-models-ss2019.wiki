@@ -10,8 +10,9 @@ Note, this task is suitable for group work. E.g. you may explore the domain toge
 
 *Platforms*
 
-[neo4j](https://neo4j.com/) is a popular and robust graph database based on a property graph model. It provides the Cypher query to query graph patterns.
-[Grakn](https://grakn.ai/) uses a hypergraph model that allows for stronger abstraction. Being geared towards AI applications it provides means for automatic reasoning and distributed analytics.
+* [neo4j](https://neo4j.com/) is a popular and robust graph database based on a property graph model. It provides the Cypher query to query graph patterns.
+* [Grakn](https://grakn.ai/) uses a hypergraph model that allows for stronger abstraction. Being geared towards AI applications it provides means for automatic reasoning and distributed analytics.
+* [Stardog](https://www.stardog.com/) is a knowledge graph platform build on the Semantic Web standard knowledge graph standard [RDF](https://www.w3.org/RDF/). Knowledge schemas and inferences can be expressed using [OWL](https://www.w3.org/TR/owl2-overview/) ontologies and [SWRL](https://www.w3.org/Submission/SWRL/) rules. 
 
 *Knowledge Domain*
 
@@ -39,6 +40,10 @@ Technology comparision
 
 *Neo4j*
 * https://neo4j.com
+
+*Stardog*
+* Ontology editor: https://protege.stanford.edu/
+* 
 
 *Product knowledge*
 * https://www.festo.com/cat/en_en/products
