@@ -36,7 +36,6 @@ Technology comparision
 * http://grakn.ai/
 * https://blog.grakn.ai/knowledge-graph-representation-grakn-ai-or-owl-506065bd3f24
 * https://dev.grakn.ai/docs/schema/rules
-relationships
 
 *Neo4j*
 * https://neo4j.com
