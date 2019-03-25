@@ -2,7 +2,7 @@
 #### Estimated Effort: 
 250 h
 ## Abstract
-Several knowledge graph platforms exists. However they differ in their underlying data representation as well as means to  query and reason over the graph. Your task is to a knowledge model from the industrial automation domain in each tool and compare the approaches.
+Popular knowledge graph platforms differ in their underlying data representation as well as means to  query and reason over the graph. Your task is to build a knowledge graph model from the industrial automation domain in each tool and compare the approaches.
 
 Note, this task is suitable for group work. E.g. you may explore the domain together, then separatly implement the model in one of the tools and together again compare the approaches.
 
@@ -10,7 +10,7 @@ Note, this task is suitable for group work. E.g. you may explore the domain toge
 
 *Platforms*
 
-* [neo4j](https://neo4j.com/) is a popular and robust graph database based on a property graph model. It provides the Cypher query to query graph patterns.
+* [neo4j](https://neo4j.com/) is a popular and robust graph database based on a property graph model. It provides the Cypher query language to query graph patterns.
 * [Grakn](https://grakn.ai/) uses a hypergraph model that allows for stronger abstraction. Being geared towards AI applications it provides means for automatic reasoning and distributed analytics.
 * [Stardog](https://www.stardog.com/) is a knowledge graph platform build on the Semantic Web standard knowledge graph standard [RDF](https://www.w3.org/RDF/). Knowledge schemas and inferences can be expressed using [OWL](https://www.w3.org/TR/owl2-overview/) ontologies and [SWRL](https://www.w3.org/Submission/SWRL/) rules. 
 
@@ -43,7 +43,6 @@ Technology comparision
 
 *Stardog*
 * Ontology editor: https://protege.stanford.edu/
-* 
 
 *Product knowledge*
 * https://www.festo.com/cat/en_en/products
