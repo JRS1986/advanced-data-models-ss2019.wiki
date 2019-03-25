@@ -1,4 +1,4 @@
-`Technology review`
+`Technology Review`
 #### Estimated Effort:
 200 h
 ## Abstract
