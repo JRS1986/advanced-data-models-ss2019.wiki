@@ -1,5 +1,4 @@
-# Project Title
-`Category`
+`Unsolved Problem`
 #### Estimated Effort: 
 ## Abstract
 A short (up to 250 word) description on the topic and why it is the most interesting topic in the whole wide world.
