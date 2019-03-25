@@ -31,6 +31,15 @@ Technology comparision
 * Qualitative comparision of in Grakn, Neo4j and Stardog w.r.t. the product modelling task.
 
 ## Literature
+
+*Grakn*
 * http://grakn.ai/
 * https://blog.grakn.ai/knowledge-graph-representation-grakn-ai-or-owl-506065bd3f24
 * https://dev.grakn.ai/docs/schema/rules
+relationships
+
+*Neo4j*
+* https://neo4j.com
+
+*Product knowledge*
+* https://www.festo.com/cat/en_en/products
