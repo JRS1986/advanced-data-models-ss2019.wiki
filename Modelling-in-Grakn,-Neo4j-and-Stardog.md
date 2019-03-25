@@ -2,14 +2,22 @@
 #### Estimated Effort: 
 250 h
 ## Abstract
-[Grakn](https://grakn.ai/) is a ... 
+Several knowledge graph platforms exists. However they differ in their underlying data representation as well as means to  query and reason over the graph. Your task is to a knowledge model from the industrial automation domain in each tool and compare the approaches.
+
+Note, this task is suitable for group work. E.g. you may explore the domain together, then separatly implement the model in one of the tools and together again compare the approaches.
+
 ## The facts
-Some facts and related work on the problem. Maybe an explanatory example. Also, include videos and links.
+
+*Platforms*
+
+[neo4j](https://neo4j.com/) is a popular and robust graph database based on a property graph model. It provides the Cypher query to query graph patterns.
+[Grakn](https://grakn.ai/) uses a hypergraph model that allows for stronger abstraction. Being geared towards AI applications it provides means for automatic reasoning and distributed analytics.
+
+*Knowledge Domain*
 
 Using components of electrical automation products (motors, motor controllers) a first knowledge model should be created. It should model the compatibilities between components. Focus are technical product features. Releavent information are 
 https://www.festo.com/cat/en_en/products
 
-Note, this task is suitable for group work. E.g. you may explore the domain together, then separatly implement the model in one of the tools and together again compare the approaches.
 
 ## Expected results
 What is expected as the outcome of this project?
