@@ -15,19 +15,20 @@ Note, this task is suitable for group work. E.g. you may explore the domain toge
 
 *Knowledge Domain*
 
-Using components of electrical automation products (motors, motor controllers) a first knowledge model should be created. It should model the compatibilities between components. Focus are technical product features. Releavent information are 
-https://www.festo.com/cat/en_en/products
-
+Using components of electrical automation products (motors, motor controllers) a first knowledge model should be created. Focus are technical product features. The model should include compatibilities between components.  Relevant information on products can be found [here](https://www.festo.com/cat/en_en/products).
 
 ## Expected results
-What is expected as the outcome of this project?
-* knowledge modelling
-** knowledge models in the resp. technology
-** queries on the knowledge model, e.g. query for compatible components
-** optionally, rules that add additional knowledge
-** description of the taken approach
-* comparision
-** qualitative comparision of the models in Grakn, Neo4j and Stardog
+
+Demonstration of knowledge modelling in the resp. technology
+
+* knowledge model of relevant product information and relationships between products 
+* queries on the knowledge model, e.g. query for compatible components
+* ideally, demonstration of reasoning to infer additional knowledge, e.g. by means of rules
+
+Description of the taken approach
+
+Technology comparision 
+* Qualitative comparision of in Grakn, Neo4j and Stardog w.r.t. the product modelling task.
 
 ## Literature
 * http://grakn.ai/
