@@ -6,7 +6,7 @@ Robotics is getting more and more important for the automation industry. Thus, i
 ## The facts
 Some facts and related work on the problem. Maybe an explanatory example. Also, include videos and links.
 ## Expected results
-What is expected as the outcome of this project?
+A model that describes how to grip unknown objects. A prototype that shows the approach and how good it is.
 ## Literature
 https://blog.hackster.io/new-mit-robotic-system-can-pick-and-place-objects-that-its-never-seen-before-a19896a4d50d   
 http://amazonpickingchallenge.org/   
