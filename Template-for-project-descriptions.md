@@ -1,10 +1,9 @@
-# Project Title
 `Category`
 #### Estimated Effort: 
 ## Abstract
 A short (up to 250 word) description on the topic and why it is the most interesting topic in the whole wide world.
 ## The facts
-Some facts and related work on the problem. Maybe an explainatory example. Also include videos and links.
+Some facts and related work on the problem. Maybe an explanatory example. Also, include videos and links.
 ## Expected results
 What is expected as the outcome of this project?
 ## Literature
