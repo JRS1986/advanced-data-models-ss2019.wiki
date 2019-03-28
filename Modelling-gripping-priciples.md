@@ -8,7 +8,7 @@ Some facts and related work on the problem. Maybe an explanatory example. Also, 
 ## Expected results
 What is expected as the outcome of this project?
 ## Literature
-https://blog.hackster.io/new-mit-robotic-system-can-pick-and-place-objects-that-its-never-seen-before-a19896a4d50d
-http://amazonpickingchallenge.org/
-https://berkeleyautomation.github.io/dex-net/
+https://blog.hackster.io/new-mit-robotic-system-can-pick-and-place-objects-that-its-never-seen-before-a19896a4d50d   
+http://amazonpickingchallenge.org/   
+https://berkeleyautomation.github.io/dex-net/   
 https://www.osaro.com/
