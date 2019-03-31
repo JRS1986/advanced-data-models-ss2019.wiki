@@ -13,6 +13,7 @@ https://blog.hackster.io/new-mit-robotic-system-can-pick-and-place-objects-that-
 http://amazonpickingchallenge.org/   
 https://berkeleyautomation.github.io/dex-net/   
 https://www.machinedesign.com/robotics/difference-between-robotic-grippers-parallel-three-finger-and-angled-designs   
+https://github.com/OntoBREP/ontobrep   
 ### Readings:
 H. Schunk und A. Wolf, Greifer in Bewegung / Faszination der Automatisierung von Handhabungsaufgaben. München: Carl Hanser Verlag, 2016.   
 G. Fantoni, S. Capiferri, und J. Tilli, „Method for Supporting the Selection of Robot Grippers“, Procedia CIRP, Bd. 21, S. 330–335, 2014.   
