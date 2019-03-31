@@ -15,6 +15,6 @@ OWL is a family of knowledge representation languages popular in the Semantic We
 ## Literature
 
 * Test cases for OWL2 inferences: 
-** wiki: http://owl.semanticweb.org/ 
-** all test cases in RDF format: http://owl.semanticweb.org/exports/all.rdf
+ * wiki: http://owl.semanticweb.org/ 
+ * all test cases in RDF format: http://owl.semanticweb.org/exports/all.rdf
 
