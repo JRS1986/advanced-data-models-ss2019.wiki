@@ -20,4 +20,4 @@ J. Schmalz und G. Reinhart, „Automated Selection and Dimensioning of Gripper S
 J. Schmalz, L. Giering, M. Hölzle, N. Huber, und G. Reinhart, „Method for the Automated Dimensioning of Gripper Systems“, Procedia CIRP, Bd. 44, S. 239–244, 2016.   
 J. Bohg, A. Morales, T. Asfour, und D. Kragic, „Data-Driven Grasp Synthesis—A Survey“, IEEE Transactions on Robotics, Bd. 30, Nr. 2, S. 289–309, Apr. 2014.   
 S. Hesse, Grundlagen der Handhabungstechnik: mit 34 Tabellen sowie 23 Übungsaufgaben und 123 Kontrollfragen: mit einer CD-ROM mit Zusatzmaterialien, Videos und Wörterbüchern Deutsch - Englisch und Englisch - Deutsch, 4., überarbeitete und erweiterte Auflage. München: Hanser, 2016.   
-[Object  detection  using  boundary  representations  of  primitive  shapes](https://mediatum.ub.tum.de/doc/1280487)   /428647.pdf   
+[Object  detection  using  boundary  representations  of  primitive  shapes](https://mediatum.ub.tum.de/doc/1280487/428647.pdf)   
