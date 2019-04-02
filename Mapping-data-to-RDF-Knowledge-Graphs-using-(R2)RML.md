@@ -5,7 +5,7 @@
 
 ## Abstract
 Given is a relational database that should be mapped to an OWL ontology. 
-Use the W3C Standard R2RML (or a language that extends this standard like RML) to describe such a mapping.
+The W3C Standard R2RML or extensions like RML are languages to express a mapping from relational database entities to knowledge graph instances. Define a target graph model (classes, relations etc.) for ER-model. Then define an R2RML mapping and execute it using an available R2RML mapper.
 
 ## The facts
 
