@@ -19,7 +19,7 @@ What is expected as the outcome of this project?
 * Implementation of an R2RML Mapping tool: https://github.com/nkons/r2rml-parser/
 * RML test : http://rml.io/yarrrml/matey/
 
-## Getting started with R2RML~-Parser
+## Getting started with R2RML-Parser
 
 Prerequises on your system: git, java 8, maven 
 
