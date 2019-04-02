@@ -25,20 +25,20 @@ Prerequises on your system: git, java 8, maven
 
 The mapping tool r2rml-parser is available on github. You can clone it like 
 
-``bash
+```bash
 git clone https://github.com/nkons/r2rml-parser
-``
+```
 
 Build the program using Maven: 
-``bash
+```bash
 mvn clean package
-``
+```
 
 If the build was successful you have a subfolder target/ with all files necessary to run r2rml-parser. 
 
-``
+```bash
 ./target/r2rml-parser-0.8-alpha/r2rml-parser.sh -p /path/to/example.properties
-``
+```
 
 As parameter you have to specify property~file that contains all configuration information such as which input, output and r2rml files are used. A template for a mapping file can be found here:
 
