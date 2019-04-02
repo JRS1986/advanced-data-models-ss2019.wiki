@@ -48,37 +48,38 @@ As parameter you have to specify property~file that contains all configuration i
 
 An example of a R2RML file:
 
-`@prefix rr:   <http://www.w3.org/ns/r2rml#> .`
-`@prefix foaf: <http://xmlns.com/foaf/0.1/> .`
-`@prefix ex:   <http://example.com/> .`
-`@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .`
-`@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>`
-`@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .`
-`@prefix fsp:  <http://www.festo.com/edrive#>.`
-`@base <http://example.com/base/> .`
+```
+@prefix rr:   <http://www.w3.org/ns/r2rml#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ex:   <http://example.com/> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix fsp:  <http://www.festo.com/edrive#>.
+@base <http://example.com/base/> .
 
-`<TriplesMap1>`
-    `a rr:TriplesMap;`
+<TriplesMap1>
+    a rr:TriplesMap;
 
-    `rr:logicalTable [ rr:tableName "achsentest" ];`
+    rr:logicalTable [ rr:tableName "achsentest" ];
 
-    `rr:subjectMap [`
-        `rr:template "http://www.festo.com/edrive#{ID}";`
-        `rr:class fsp:Axis;];`
-    `rr:predicateObjectMap [`
-        `rr:predicate rdfs:label ;`
-        `rr:objectMap [ rr:column "TYPECODE" ]; ];`
-    `rr:predicateObjectMap [`
-        `rr:predicate fsp:max-velocity ;`
-        `rr:objectMap [ rr:column "MAX_HUB"; rr:datatype xsd:double ]; ].`
+    rr:subjectMap [
+        rr:template "http://www.festo.com/edrive#{ID}";
+        rr:class fsp:Axis;];
+    rr:predicateObjectMap [
+        rr:predicate rdfs:label ;
+        rr:objectMap [ rr:column "TYPECODE" ]; ];
+    rr:predicateObjectMap [
+        rr:predicate fsp:max-velocity ;
+        rr:objectMap [ rr:column "MAX_HUB"; rr:datatype xsd:double ]; ].
 
 
-`<#TriplesMap2>`
-    `rr:logicalTable [ rr:sqlQuery`
-        `"""SELECT ID, TYPECODE FROM achsentest`
-             `WHERE TYPECODE REGEXP('-GK');""" ];`
-    `rr:subjectMap [ rr:template "http://www.festo.com/edrive#{ID}"; ];`
-    `rr:predicateObjectMap [`
-      `rr:predicate rdf:type;`
-      `rr:objectMap [ rr:template "http://www.festo.com/edrive#StandardSlide" ]; ].`
-
+<#TriplesMap2>
+    rr:logicalTable [ rr:sqlQuery
+        """SELECT ID, TYPECODE FROM achsentest
+             WHERE TYPECODE REGEXP('-GK');""" ];
+    rr:subjectMap [ rr:template "http://www.festo.com/edrive#{ID}"; ];
+    rr:predicateObjectMap [
+      rr:predicate rdf:type;
+      rr:objectMap [ rr:template "http://www.festo.com/edrive#StandardSlide" ]; ].
+```
