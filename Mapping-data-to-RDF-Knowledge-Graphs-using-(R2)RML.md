@@ -19,8 +19,7 @@ What is expected as the outcome of this project?
 * Implementation of an R2RML Mapping tool: https://github.com/nkons/r2rml-parser/
 * RML test : http://rml.io/yarrrml/matey/
 
-##
-1 Getting started with R2RML~-Parser
+## Getting started with R2RML~-Parser
 
 Prerequises on your system: git, java 8, maven 
 
@@ -42,11 +41,13 @@ If the build was successful you have a subfolder target/ with all files necessar
 ``
 
 As parameter you have to specify property~file that contains all configuration information such as which input, output and r2rml files are used. A template for a mapping file can be found here:
+
 ``
 ./src/test/resources/test.properties
 ``
 
-A example of a R2RML file:
+An example of a R2RML file:
+
 ``
 @prefix rr:   <http://www.w3.org/ns/r2rml#> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
