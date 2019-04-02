@@ -7,10 +7,6 @@
 Given is a relational database that should be mapped to an OWL ontology. 
 The W3C Standard R2RML or extensions like RML are languages to express a mapping from relational database entities to knowledge graph instances. Define a target graph model (classes, relations etc.) for ER-model. Then define an R2RML mapping and execute it using an available R2RML mapper.
 
-## The facts
-
-R2RML has a textual format that. 
-Visual R2RML-editors like [Karma](http://usc-isi-i2.github.io/karma/)
 
 ## Expected results
 What is expected as the outcome of this project?
@@ -23,6 +19,7 @@ What is expected as the outcome of this project?
 *Tools*:
 * Implementation of an R2RML Mapping tool: https://github.com/nkons/r2rml-parser/
 * RML test : http://rml.io/yarrrml/matey/
+* Visual RML editor: [Karma](http://usc-isi-i2.github.io/karma/)   (note: from our experience it is easier to use a handcrafted R2RML file but the editor may be useful to get initial results and ideas on how to create mappings in difficult cases.)
 
 ## Getting started with R2RML-Parser
 
