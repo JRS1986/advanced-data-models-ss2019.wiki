@@ -1,12 +1,17 @@
 `Technology Review`
+
 #### Estimated Effort: 
 250 h
+
 ## Abstract
 Given is a relational database that should be mapped to an OWL ontology. 
-W3C Standard R2RML or languages that extend this standard like RML.
+Use the W3C Standard R2RML (or a language that extends this standard like RML) to describe such a mapping.
 
 ## The facts
-Some facts and related work on the problem. Maybe an explanatory example. Also, include videos and links.
+
+R2RML has a textual format that. 
+Visual R2RML-editors like [Karma](http://usc-isi-i2.github.io/karma/)
+
 ## Expected results
 What is expected as the outcome of this project?
 ## Literature
