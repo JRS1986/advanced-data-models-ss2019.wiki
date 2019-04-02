@@ -40,11 +40,8 @@ If the build was successful you have a subfolder target/ with all files necessar
 ./target/r2rml-parser-0.8-alpha/r2rml-parser.sh -p /path/to/example.properties
 ```
 
-As parameter you have to specify property~file that contains all configuration information such as which input, output and r2rml files are used. A template for a mapping file can be found here:
-
-```bash
-./src/test/resources/test.properties
-```
+As parameter you have to specify property~file that contains all configuration information such as which input, output and r2rml files are used. A template for a mapping file can be found here: 
+[r2rml.properties](https://github.com/nkons/r2rml-parser/blob/master/r2rml.properties)
 
 An example of a R2RML file:
 
