@@ -18,3 +18,67 @@ What is expected as the outcome of this project?
 *Tools*:
 * Implementation of an R2RML Mapping tool: https://github.com/nkons/r2rml-parser/
 * RML test : http://rml.io/yarrrml/matey/
+
+##
+1 Getting started with R2RML~-Parser
+
+Prerequises on your system: git, java 8, maven 
+
+The mapping tool r2rml-parser is available on github. You can clone it like 
+
+``
+git clone https://github.com/nkons/r2rml-parser
+``
+
+Build the program using Maven: 
+``
+mvn clean package
+``
+
+If the build was successful you have a subfolder target/ with all files necessary to run r2rml-parser. 
+
+``
+./target/r2rml-parser-0.8-alpha/r2rml-parser.sh -p /path/to/example.properties
+``
+
+As parameter you have to specify property~file that contains all configuration information such as which input, output and r2rml files are used. A template for a mapping file can be found here:
+``
+./src/test/resources/test.properties
+``
+
+A example of a R2RML file:
+``
+@prefix rr:   <http://www.w3.org/ns/r2rml#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ex:   <http://example.com/> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix fsp:  <http://www.festo.com/edrive#>.
+@base <http://example.com/base/> .
+
+<TriplesMap1>
+    a rr:TriplesMap;
+
+    rr:logicalTable [ rr:tableName "achsentest" ];
+
+    rr:subjectMap [
+        rr:template "http://www.festo.com/edrive#{ID}";
+        rr:class fsp:Axis;];
+    rr:predicateObjectMap [
+        rr:predicate rdfs:label ;
+        rr:objectMap [ rr:column "TYPECODE" ]; ];
+    rr:predicateObjectMap [
+        rr:predicate fsp:max-velocity ;
+        rr:objectMap [ rr:column "MAX_HUB"; rr:datatype xsd:double ]; ].
+
+
+<#TriplesMap2>
+    rr:logicalTable [ rr:sqlQuery
+        """SELECT ID, TYPECODE FROM achsentest
+             WHERE TYPECODE REGEXP('-GK');""" ];
+    rr:subjectMap [ rr:template "http://www.festo.com/edrive#{ID}"; ];
+    rr:predicateObjectMap [
+      rr:predicate rdf:type;
+      rr:objectMap [ rr:template "http://www.festo.com/edrive#StandardSlide" ]; ].
+``
